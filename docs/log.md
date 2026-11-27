@@ -10,3 +10,4 @@
 - 2026-11-27 [lead] repo/src/demo_bringup/launch/monitor_demo.launch.py — 新增。talker 6 条@500ms 喂 monitor，`exit_after_msgs=5`、`run_seconds=0.0`，OnProcessExit(monitor)→Shutdown()。为什么：验收第 4 条要求单独验证 monitor 写文件。实测 log 40 字节 hello 0..4、退出码 0。
 - 2026-11-27 [lead] repo/resource/ — 重拍 zsq_3_chain（退出条件 1 + 退出码 0）、新增 zsq_4_monitor_demo、zsq_5_sigint，删除过时的 zsq_4_chain_probe。为什么：旧图还是 run_seconds=5.0 + probe 口径。
 - 2026-11-27 [lead] repo/README.md — 重写：补 monitor_demo、两个退出条件的对照表、方案 B 明确标 workaround、验收第 4 条改口径、截图表 5 张。为什么：组长要求 README 说明选了哪个退出条件与关 listener 方案。
+- 2026-11-27 [lead] repo/docs/ + 远端仓库 — 把 struct/code/log 三份文档收进仓库 docs/，在 VM 里 git init→commit（7392eac、ac2f334）并 push 到 git@github.com:BreadButter2778/ros2_launch_events.git；远端 main = ac2f334。为什么：作业要求提交文档，宿主 FOUex/ 根保留源文件，repo/docs/ 是随仓库发布的副本。
