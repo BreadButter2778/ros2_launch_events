@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
+  <name>demo_bringup</name>
+  <version>0.0.1</version>
+  <description>IFR 第四次作业：纯 launch 包，集中存放 basic / chain 两个 launch 文件</description>
+  <maintainer email="hsq_butter@163.com">zsq</maintainer>
+  <license>Apache-2.0</license>
+
+  <buildtool_depend>ament_cmake</buildtool_depend>
+
+  <exec_depend>ros2launch</exec_depend>
+  <exec_depend>demo_nodes_cpp</exec_depend>
+  <exec_depend>demo_monitor</exec_depend>
+
+  <export>
+    <build_type>ament_cmake</build_type>
+  </export>
+</package>

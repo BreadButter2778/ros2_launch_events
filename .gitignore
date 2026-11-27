@@ -1,0 +1,16 @@
+# colcon / ROS 2 build artifacts
+build/
+install/
+log/
+
+# ROS logs
+*.log
+
+# monitor 落盘产物（运行期生成，不入库）
+monitor_log.txt
+
+# editor / OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
