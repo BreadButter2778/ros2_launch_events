@@ -22,6 +22,10 @@ src/
         ├── chain.launch.py      # 事件链：talker 退出 → 关 listener → 起 monitor → monitor 退出 → Shutdown
         └── monitor_demo.launch.py # 单独验证 monitor 订阅 + 落盘（验收第 4 条）
 resource/                      # 验收截图
+docs/
+├── struct.md                  # 项目结构、关键设计结论、已知坑、验收证据
+├── code.md                    # 每个函数的「做什么 / 执行步骤 / 坑」黑盒说明书
+└── log.md                     # 改动流水账
 ```
 
 ## 二、编译与运行
